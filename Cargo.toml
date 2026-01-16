@@ -18,7 +18,7 @@ bevy = { version = "0.17", default-features = false, features = [
   "bevy_log",
   "png",
 ] }
-bevy_mesh = "0.17"
+bevy_mesh = "0.18"
 bevy_atmosphere_macros = { path = "macros", version = "0.8" }
 cfg-if = "1.0"
 
